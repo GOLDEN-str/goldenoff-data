@@ -32,6 +32,38 @@
       },
       "attribution": "© OpenStreetMap contributors",
       "license": "ODbL-1.0"
+    },
+    {
+      "id": "morelia-urbana",
+      "name": "Morelia urbana",
+      "country": "MX",
+      "state": "Michoacán",
+      "coverage_type": "urban",
+      "version": "1.0.0",
+      "bbox": [
+        -101.29,
+        19.63,
+        -101.11,
+        19.78
+      ],
+      "published": true,
+      "enabled": false,
+      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/morelia-urbana-v1.0.0",
+      "routing": {
+        "filename": "morelia-urbana.gor.sqlite",
+        "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/morelia-urbana-v1.0.0/morelia-urbana.gor.sqlite",
+        "size_bytes": 71073792,
+        "sha256": "8a7b47c8740e148b66d90a94e7b168b484d9c5948bd7dd06ce74e6fdac2a7411",
+        "manifest": {
+          "filename": "morelia-urbana.gor.sqlite.manifest.json",
+          "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/morelia-urbana-v1.0.0/morelia-urbana.gor.sqlite.manifest.json",
+          "size_bytes": 16394,
+          "sha256": "c72769285501dd16325e4403c649111436e5ee4a3e74ac764a69ea6495581269"
+        }
+      },
+      "attribution": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0"
     }
   ]
 }
