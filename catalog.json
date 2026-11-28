@@ -15,8 +15,8 @@
         19.54
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Release publicada. Habilitar después de verificar descargas reales, manifiesto y prueba de instalación desde GoldenOff.",
+      "enabled": true,
+      "activation_note": "Descarga, tamaños, SHA-256, instalación, precarga y ruta offline verificados en emulador Android Pixel 8; pendiente repetir en teléfono físico.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/patzcuaro-urbana-v1.0.0",
       "routing": {
         "filename": "patzcuaro-urbana.gor.sqlite",
