@@ -31,7 +31,19 @@
         }
       },
       "attribution": "© OpenStreetMap contributors",
-      "license": "ODbL-1.0"
+      "license": "ODbL-1.0",
+      "poi": {
+        "filename": "patzcuaro-urbana.poi.sqlite",
+        "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/patzcuaro-urbana-v1.0.0/patzcuaro-urbana.poi.sqlite",
+        "size_bytes": 204800,
+        "sha256": "679a077f1ac524e5c60602b45b873e37898168628a4013abe439fded818f9bd1",
+        "manifest": {
+          "filename": "patzcuaro-urbana.poi.sqlite.manifest.json",
+          "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/patzcuaro-urbana-v1.0.0/patzcuaro-urbana.poi.sqlite.manifest.json",
+          "size_bytes": 1142,
+          "sha256": "387c162351582c68250e50498a2041ea46f322a3addd6e6ad2459d0db30dad90"
+        }
+      }
     },
     {
       "id": "morelia-urbana",
