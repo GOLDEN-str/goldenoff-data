@@ -6,11 +6,11 @@ Este repositorio distribuye los **datos** necesarios para calcular rutas con Gol
 
 ## Estado
 
-- **Catálogo:** [`catalog.json`](catalog.json), con Pátzcuaro urbano habilitado para descarga.
-- **Primera Release publicada:** [Pátzcuaro urbano v1.0.0](https://github.com/GOLDEN-str/goldenoff-data/releases/tag/patzcuaro-urbana-v1.0.0).
-- **Validación:** descarga íntegra de ambos archivos, instalación, precarga y ruta offline comprobadas en emulador Android Pixel 8. Queda pendiente una prueba en teléfono físico.
+- **Catálogo:** [`catalog.json`](catalog.json), con Pátzcuaro habilitado y Morelia registrada pero desactivada.
+- **Pátzcuaro urbano v1.0.0:** [Release publicada](https://github.com/GOLDEN-str/goldenoff-data/releases/tag/patzcuaro-urbana-v1.0.0), descarga e instalación verificadas, ruta offline probada en emulador Android Pixel 8. Prueba en teléfono físico pendiente.
+- **Morelia urbana v1.0.0:** [Release publicada automáticamente](https://github.com/GOLDEN-str/goldenoff-data/releases/tag/morelia-urbana-v1.0.0), paquete compilado, auditado y registrado en el catálogo; **enabled: false** hasta comprobar instalación y navegación offline del paquete descargado.
 
-**Importante:** que una región esté compilada localmente no significa que ya esté disponible para descargar. Una región nueva permanece con `enabled: false` hasta comprobar descarga, integridad e instalación. Pátzcuaro ya superó esa validación en emulador y se encuentra habilitado.
+**Importante:** que una región esté compilada localmente no significa que ya esté disponible para descargar. Una región nueva permanece con `enabled: false` hasta comprobar descarga, integridad e instalación. Pátzcuaro ya superó esa validación en emulador y se encuentra habilitado. Morelia sigue desactivada hasta pasar la validación equivalente.
 
 ## Cómo se publicará una región
 
@@ -25,7 +25,7 @@ Este repositorio distribuye los **datos** necesarios para calcular rutas con Gol
 
 ## Formato del catálogo
 
-El archivo `catalog.json` contiene un objeto con `schema_version` y `regions`. `regions` contiene una entrada inicial de Pátzcuaro con sus URL y los SHA-256 que informa GitHub para los activos. La entrada está **habilitada**, después de probar su descarga e instalación con el cliente de GoldenOff. Antes de ampliar el catálogo, mantener compatibilidad con el esquema de catálogo que consume la app.
+El archivo `catalog.json` contiene un objeto con `schema_version` y `regions`. `regions` contiene entradas de Pátzcuaro y Morelia, con URL, tamaños y SHA-256 verificados contra los activos de cada Release. Pátzcuaro está **habilitada** tras probar descarga e instalación con GoldenOff; Morelia está **deshabilitada** en espera de esa validación. Conservar la compatibilidad con el esquema que consume la app.
 
 ## Alcance de los datos
 
