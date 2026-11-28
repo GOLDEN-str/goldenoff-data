@@ -6,11 +6,11 @@ Este repositorio distribuye los **datos** necesarios para calcular rutas con Gol
 
 ## Estado
 
-- **Catálogo:** [`catalog.json`](catalog.json), con Pátzcuaro urbano registrado pero todavía deshabilitado para clientes.
+- **Catálogo:** [`catalog.json`](catalog.json), con Pátzcuaro urbano habilitado para descarga.
 - **Primera Release publicada:** [Pátzcuaro urbano v1.0.0](https://github.com/GOLDEN-str/goldenoff-data/releases/tag/patzcuaro-urbana-v1.0.0).
-- **Siguiente paso:** verificar las descargas completas, el manifiesto y la instalación en la app antes de activar la región.
+- **Validación:** descarga íntegra de ambos archivos, instalación, precarga y ruta offline comprobadas en emulador Android Pixel 8. Queda pendiente una prueba en teléfono físico.
 
-**Importante:** que una región esté compilada localmente no significa que ya esté disponible para descargar. Una región puede registrarse en el catálogo al publicarse la Release, pero debe permanecer con `enabled: false` hasta que se comprueben las descargas reales, la integridad y la instalación en la aplicación.
+**Importante:** que una región esté compilada localmente no significa que ya esté disponible para descargar. Una región nueva permanece con `enabled: false` hasta comprobar descarga, integridad e instalación. Pátzcuaro ya superó esa validación en emulador y se encuentra habilitado.
 
 ## Cómo se publicará una región
 
@@ -25,7 +25,7 @@ Este repositorio distribuye los **datos** necesarios para calcular rutas con Gol
 
 ## Formato del catálogo
 
-El archivo `catalog.json` contiene un objeto con `schema_version` y `regions`. `regions` contiene una entrada inicial de Pátzcuaro con sus URL y los SHA-256 que informa GitHub para los activos. La entrada está **deshabilitada** mientras no se complete la prueba de instalación. **Este catálogo aún no es un contrato definitivo de API**: se debe alinear y validar con el cliente de descargas antes de habilitar la región.
+El archivo `catalog.json` contiene un objeto con `schema_version` y `regions`. `regions` contiene una entrada inicial de Pátzcuaro con sus URL y los SHA-256 que informa GitHub para los activos. La entrada está **habilitada**, después de probar su descarga e instalación con el cliente de GoldenOff. Antes de ampliar el catálogo, mantener compatibilidad con el esquema de catálogo que consume la app.
 
 ## Alcance de los datos
 
