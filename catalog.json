@@ -1,4 +1,37 @@
 {
   "schema_version": 1,
-  "regions": []
+  "regions": [
+    {
+      "id": "patzcuaro-urbana",
+      "name": "Pátzcuaro urbano",
+      "country": "MX",
+      "state": "Michoacán",
+      "coverage_type": "urban",
+      "version": "1.0.0",
+      "bbox": [
+        -101.64,
+        19.49,
+        -101.58,
+        19.54
+      ],
+      "published": true,
+      "enabled": false,
+      "activation_note": "Release publicada. Habilitar después de verificar descargas reales, manifiesto y prueba de instalación desde GoldenOff.",
+      "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/patzcuaro-urbana-v1.0.0",
+      "routing": {
+        "filename": "patzcuaro-urbana.gor.sqlite",
+        "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/patzcuaro-urbana-v1.0.0/patzcuaro-urbana.gor.sqlite",
+        "size_bytes": 6316032,
+        "sha256": "011b7854c40f26c4f0cc229e7902022a482d87e8e5545df08f4fdb02b2ed1c3a",
+        "manifest": {
+          "filename": "patzcuaro-urbana.gor.sqlite.manifest.json",
+          "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/patzcuaro-urbana-v1.0.0/patzcuaro-urbana.gor.sqlite.manifest.json",
+          "size_bytes": 11548,
+          "sha256": "1d3e3680ea3d1fe7c8e195da44c764757fd4d798dde66570fc9b8c1215408e2a"
+        }
+      },
+      "attribution": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0"
+    }
+  ]
 }
