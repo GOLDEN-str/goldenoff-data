@@ -6,11 +6,11 @@ Este repositorio distribuye los **datos** necesarios para calcular rutas con Gol
 
 ## Estado
 
-- **Catálogo:** [`catalog.json`](catalog.json), preparado inicialmente sin regiones anunciadas.
-- **Primera región prevista:** Pátzcuaro urbano, Michoacán, México.
-- **Descargas públicas:** pendientes de publicar y verificar.
+- **Catálogo:** [`catalog.json`](catalog.json), con Pátzcuaro urbano registrado pero todavía deshabilitado para clientes.
+- **Primera Release publicada:** [Pátzcuaro urbano v1.0.0](https://github.com/GOLDEN-str/goldenoff-data/releases/tag/patzcuaro-urbana-v1.0.0).
+- **Siguiente paso:** verificar las descargas completas, el manifiesto y la instalación en la app antes de activar la región.
 
-**Importante:** que una región esté compilada localmente no significa que ya esté disponible para descargar. Una región solo debe aparecer en el catálogo cuando los archivos de la Release sean accesibles, los tamaños y SHA-256 estén verificados, y la instalación haya sido probada.
+**Importante:** que una región esté compilada localmente no significa que ya esté disponible para descargar. Una región puede registrarse en el catálogo al publicarse la Release, pero debe permanecer con `enabled: false` hasta que se comprueben las descargas reales, la integridad y la instalación en la aplicación.
 
 ## Cómo se publicará una región
 
@@ -25,7 +25,7 @@ Este repositorio distribuye los **datos** necesarios para calcular rutas con Gol
 
 ## Formato del catálogo
 
-El archivo `catalog.json` contiene un objeto con `schema_version` y `regions`. Mientras no haya una Release real verificada, `regions` estará vacío. **La estructura detallada de una entrada se definirá y validará junto al cliente de descargas** antes de publicar Pátzcuaro; no es aún un contrato definitivo de API.
+El archivo `catalog.json` contiene un objeto con `schema_version` y `regions`. `regions` contiene una entrada inicial de Pátzcuaro con sus URL y los SHA-256 que informa GitHub para los activos. La entrada está **deshabilitada** mientras no se complete la prueba de instalación. **Este catálogo aún no es un contrato definitivo de API**: se debe alinear y validar con el cliente de descargas antes de habilitar la región.
 
 ## Alcance de los datos
 
