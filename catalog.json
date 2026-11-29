@@ -43,6 +43,41 @@
           "size_bytes": 1142,
           "sha256": "387c162351582c68250e50498a2041ea46f322a3addd6e6ad2459d0db30dad90"
         }
+      },
+      "map": {
+        "filename": "patzcuaro-urbana.map.pmtiles",
+        "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/patzcuaro-urbana-v1.0.0/patzcuaro-urbana.map.pmtiles",
+        "size_bytes": 622178,
+        "sha256": "e7b09f1b6932660526727da9d4104700e7e7cb6df40cfb737e2732084812ecbb",
+        "manifest": {
+          "filename": "patzcuaro-urbana.map.pmtiles.manifest.json",
+          "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/patzcuaro-urbana-v1.0.0/patzcuaro-urbana.map.pmtiles.manifest.json",
+          "size_bytes": 1783,
+          "sha256": "08653b054f15b913975247369194c0fd2401c80910f8647b9cd5405c02b67a20"
+        },
+        "resources": [
+          {
+            "path": "style.template.json",
+            "filename": "patzcuaro-urbana.map.style.template.json",
+            "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/patzcuaro-urbana-v1.0.0/patzcuaro-urbana.map.style.template.json",
+            "size_bytes": 2155,
+            "sha256": "b2fe39f7fa2040d3e12f0639d6e719694af456eb230fb9b66d1ee2bc13dd42f6"
+          },
+          {
+            "path": "glyphs/OFL.txt",
+            "filename": "patzcuaro-urbana.map.glyphs_OFL.txt",
+            "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/patzcuaro-urbana-v1.0.0/patzcuaro-urbana.map.glyphs_OFL.txt",
+            "size_bytes": 4396,
+            "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a"
+          },
+          {
+            "path": "glyphs/Noto Sans Regular/0-255.pbf",
+            "filename": "patzcuaro-urbana.map.glyphs_Noto_Sans_Regular_0-255.pbf",
+            "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/patzcuaro-urbana-v1.0.0/patzcuaro-urbana.map.glyphs_Noto_Sans_Regular_0-255.pbf",
+            "size_bytes": 76580,
+            "sha256": "ef1f38a3f1978591e846e9eaddf8a54f7047f546fc6aaed7872cc53151a5de78"
+          }
+        ]
       }
     },
     {
