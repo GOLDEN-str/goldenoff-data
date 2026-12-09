@@ -1245,6 +1245,95 @@
           }
         ]
       }
+    },
+    {
+      "id": "municipio-16009",
+      "name": "Ario",
+      "country": "MX",
+      "state": "Michoacán de Ocampo",
+      "coverage_type": "municipal",
+      "version": "1.0.0",
+      "bbox": [
+        -101.85538566,
+        18.95012992,
+        -101.56230605,
+        19.308654051
+      ],
+      "published": true,
+      "enabled": false,
+      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16009-v1.0.0",
+      "routing": {
+        "filename": "municipio-16009.gor.sqlite",
+        "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16009-v1.0.0/municipio-16009.gor.sqlite",
+        "size_bytes": 22519808,
+        "sha256": "f99cbed1fbea13b9520d520bac8bc51e700e9eeddc77037d28bb4239611fe515",
+        "manifest": {
+          "filename": "municipio-16009.gor.sqlite.manifest.json",
+          "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16009-v1.0.0/municipio-16009.gor.sqlite.manifest.json",
+          "size_bytes": 16633,
+          "sha256": "700bf0d5bb122f0ddb90867a96c70d23c62cdc9bbe7809c4c012a736b96b76f9"
+        }
+      },
+      "attribution": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "parent_id": "geo_16",
+      "boundary_type": "polygon",
+      "boundary_sha256": "315d1243f9cf59273a39d008409f26d85129b29c44d22b6b82cac2c907a27d70",
+      "poi": {
+        "filename": "municipio-16009.poi.sqlite",
+        "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16009-v1.0.0/municipio-16009.poi.sqlite",
+        "size_bytes": 77824,
+        "sha256": "a8900ecd5abd4c0415c4749983d67aa159bc993d5894fbf435e98afded7d942c",
+        "manifest": {
+          "filename": "municipio-16009.poi.sqlite.manifest.json",
+          "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16009-v1.0.0/municipio-16009.poi.sqlite.manifest.json",
+          "size_bytes": 1250,
+          "sha256": "686fb8c778ee2af77b5e4e9d3cc00c2d05a4d54d892ec295a9bbd26d7472e77e"
+        }
+      },
+      "map": {
+        "filename": "municipio-16009.map.pmtiles",
+        "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16009-v1.0.0/municipio-16009.map.pmtiles",
+        "size_bytes": 884835,
+        "sha256": "1c11ed3a4710f47d12184f0aee397f38835201f05544a1a062602574b4e6f5b2",
+        "manifest": {
+          "filename": "municipio-16009.map.pmtiles.manifest.json",
+          "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16009-v1.0.0/municipio-16009.map.pmtiles.manifest.json",
+          "size_bytes": 2078,
+          "sha256": "a1683f957cd6dffd31fbf3dc8b05c18502d1ed72a3d3bebea5e91f761c61515b"
+        },
+        "resources": [
+          {
+            "path": "style.template.json",
+            "filename": "municipio-16009.map.style.template.json",
+            "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16009-v1.0.0/municipio-16009.map.style.template.json",
+            "size_bytes": 2155,
+            "sha256": "b2fe39f7fa2040d3e12f0639d6e719694af456eb230fb9b66d1ee2bc13dd42f6"
+          },
+          {
+            "path": "glyphs/OFL.txt",
+            "filename": "municipio-16009.map.glyphs_OFL.txt",
+            "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16009-v1.0.0/municipio-16009.map.glyphs_OFL.txt",
+            "size_bytes": 4396,
+            "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a"
+          },
+          {
+            "path": "glyphs/Noto Sans Regular/0-255.pbf",
+            "filename": "municipio-16009.map.glyphs_Noto_Sans_Regular_0-255.pbf",
+            "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16009-v1.0.0/municipio-16009.map.glyphs_Noto_Sans_Regular_0-255.pbf",
+            "size_bytes": 76580,
+            "sha256": "ef1f38a3f1978591e846e9eaddf8a54f7047f546fc6aaed7872cc53151a5de78"
+          },
+          {
+            "path": "glyphs/Noto Sans Regular/8192-8447.pbf",
+            "filename": "municipio-16009.map.glyphs_Noto_Sans_Regular_8192-8447.pbf",
+            "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16009-v1.0.0/municipio-16009.map.glyphs_Noto_Sans_Regular_8192-8447.pbf",
+            "size_bytes": 34070,
+            "sha256": "f061e5b4e42e5925228534d8822b423a029569263db09f5ce44573600d45295f"
+          }
+        ]
+      }
     }
   ]
 }
