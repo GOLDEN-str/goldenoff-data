@@ -110,7 +110,75 @@
         }
       },
       "attribution": "© OpenStreetMap contributors",
-      "license": "ODbL-1.0"
+      "license": "ODbL-1.0",
+      "poi": {
+        "filename": "morelia-urbana.poi.sqlite",
+        "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/morelia-urbana-v1.0.0/morelia-urbana.poi.sqlite",
+        "size_bytes": 1978368,
+        "sha256": "c02beba842d19ca3a3e602aa29575732e39d762ff7ea20a419e6f58c6fb573f4",
+        "manifest": {
+          "filename": "morelia-urbana.poi.sqlite.manifest.json",
+          "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/morelia-urbana-v1.0.0/morelia-urbana.poi.sqlite.manifest.json",
+          "size_bytes": 1150,
+          "sha256": "371b921d7364d70edc1a99fce3c3edb477a3538517c1a0c1863822f23e37cd81"
+        }
+      },
+      "map": {
+        "filename": "morelia-urbana.map.pmtiles",
+        "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/morelia-urbana-v1.0.0/morelia-urbana.map.pmtiles",
+        "size_bytes": 6156499,
+        "sha256": "b129c8bef5a7367f856cdb4a901a310f744200990f96c83b9f59889391bcf384",
+        "manifest": {
+          "filename": "morelia-urbana.map.pmtiles.manifest.json",
+          "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/morelia-urbana-v1.0.0/morelia-urbana.map.pmtiles.manifest.json",
+          "size_bytes": 2344,
+          "sha256": "5ba741978ebfb249580ef67b286217d8d5be5bf7c858a4234e4068b6bf135950"
+        },
+        "resources": [
+          {
+            "path": "style.template.json",
+            "filename": "morelia-urbana.map.style.template.json",
+            "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/morelia-urbana-v1.0.0/morelia-urbana.map.style.template.json",
+            "size_bytes": 2155,
+            "sha256": "b2fe39f7fa2040d3e12f0639d6e719694af456eb230fb9b66d1ee2bc13dd42f6"
+          },
+          {
+            "path": "glyphs/OFL.txt",
+            "filename": "morelia-urbana.map.glyphs_OFL.txt",
+            "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/morelia-urbana-v1.0.0/morelia-urbana.map.glyphs_OFL.txt",
+            "size_bytes": 4396,
+            "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a"
+          },
+          {
+            "path": "glyphs/Noto Sans Regular/0-255.pbf",
+            "filename": "morelia-urbana.map.glyphs_Noto_Sans_Regular_0-255.pbf",
+            "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/morelia-urbana-v1.0.0/morelia-urbana.map.glyphs_Noto_Sans_Regular_0-255.pbf",
+            "size_bytes": 76580,
+            "sha256": "ef1f38a3f1978591e846e9eaddf8a54f7047f546fc6aaed7872cc53151a5de78"
+          },
+          {
+            "path": "glyphs/Noto Sans Regular/256-511.pbf",
+            "filename": "morelia-urbana.map.glyphs_Noto_Sans_Regular_256-511.pbf",
+            "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/morelia-urbana-v1.0.0/morelia-urbana.map.glyphs_Noto_Sans_Regular_256-511.pbf",
+            "size_bytes": 127219,
+            "sha256": "992557f9e2574cfb9a75e16c7b52832578849772b7c9a6e480d6213fb008fe5d"
+          },
+          {
+            "path": "glyphs/Noto Sans Regular/768-1023.pbf",
+            "filename": "morelia-urbana.map.glyphs_Noto_Sans_Regular_768-1023.pbf",
+            "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/morelia-urbana-v1.0.0/morelia-urbana.map.glyphs_Noto_Sans_Regular_768-1023.pbf",
+            "size_bytes": 74752,
+            "sha256": "6e27cdd6edce5b11c469a24b333ecefc0d4b082491b71d6924ce0be6eeba71c3"
+          },
+          {
+            "path": "glyphs/Noto Sans Regular/8192-8447.pbf",
+            "filename": "morelia-urbana.map.glyphs_Noto_Sans_Regular_8192-8447.pbf",
+            "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/morelia-urbana-v1.0.0/morelia-urbana.map.glyphs_Noto_Sans_Regular_8192-8447.pbf",
+            "size_bytes": 34070,
+            "sha256": "f061e5b4e42e5925228534d8822b423a029569263db09f5ce44573600d45295f"
+          }
+        ]
+      }
     }
   ]
 }
