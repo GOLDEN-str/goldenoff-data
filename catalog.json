@@ -94,8 +94,8 @@
         19.78
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para uso público el 2026-12-08 tras prueba real en BRP_NX1 (Android 16): descarga e instalación de grafo, POI y PMTiles con SHA-256 verificados; mapa PMTiles renderizado sin Internet; búsqueda y selección de POI; ruta e instrucción mediante GoldenOff Routing offline. Pendientes: seguimiento GPS con desplazamiento físico, recálculo y validación visual de las últimas correcciones.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/morelia-urbana-v1.0.0",
       "routing": {
         "filename": "morelia-urbana.gor.sqlite",
