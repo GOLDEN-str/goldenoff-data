@@ -1580,6 +1580,88 @@
           }
         ]
       }
+    },
+    {
+      "id": "municipio-16015",
+      "name": "Coalcomán de Vázquez Pallares",
+      "country": "MX",
+      "state": "Michoacán de Ocampo",
+      "coverage_type": "municipal",
+      "version": "1.0.0",
+      "bbox": [
+        -103.39582162,
+        18.31097554,
+        -102.82339302,
+        19.03559929
+      ],
+      "published": true,
+      "enabled": false,
+      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16015-v1.0.0",
+      "routing": {
+        "filename": "municipio-16015.gor.sqlite",
+        "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16015-v1.0.0/municipio-16015.gor.sqlite",
+        "size_bytes": 48918528,
+        "sha256": "f123b01b2b08cba17d586596fe4caf34484e0351a6a05b1650367189d9b83a50",
+        "manifest": {
+          "filename": "municipio-16015.gor.sqlite.manifest.json",
+          "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16015-v1.0.0/municipio-16015.gor.sqlite.manifest.json",
+          "size_bytes": 16634,
+          "sha256": "85114f07cd5b4d0ffe9b23e6277959a7beb5a66a3971c450136912123295a3fa"
+        }
+      },
+      "attribution": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "parent_id": "geo_16",
+      "boundary_type": "polygon",
+      "boundary_sha256": "ad21086ec271ecfaa996a00d2b24e26dcd5e6e1d90d6fa8db2cd3edf983ff8be",
+      "poi": {
+        "filename": "municipio-16015.poi.sqlite",
+        "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16015-v1.0.0/municipio-16015.poi.sqlite",
+        "size_bytes": 73728,
+        "sha256": "2aca81d833b5787cdf97a498437aa734476eb3e797f2c83cbbac90bd78bdaca1",
+        "manifest": {
+          "filename": "municipio-16015.poi.sqlite.manifest.json",
+          "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16015-v1.0.0/municipio-16015.poi.sqlite.manifest.json",
+          "size_bytes": 1222,
+          "sha256": "b97bbc1e9366dcaf7027735095732472e492b820c32eb84e234c87a9e16104e8"
+        }
+      },
+      "map": {
+        "filename": "municipio-16015.map.pmtiles",
+        "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16015-v1.0.0/municipio-16015.map.pmtiles",
+        "size_bytes": 1417382,
+        "sha256": "6bf6459c7096c1b0f417c76ea5f42b683db2ea4ba4f7cd42f5583c0a3c67e6e8",
+        "manifest": {
+          "filename": "municipio-16015.map.pmtiles.manifest.json",
+          "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16015-v1.0.0/municipio-16015.map.pmtiles.manifest.json",
+          "size_bytes": 1900,
+          "sha256": "66986b8c33518b9d7cfe3a89d08086d173b1e5e330fcf3eed902ada5acc8bae7"
+        },
+        "resources": [
+          {
+            "path": "style.template.json",
+            "filename": "municipio-16015.map.style.template.json",
+            "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16015-v1.0.0/municipio-16015.map.style.template.json",
+            "size_bytes": 2155,
+            "sha256": "b2fe39f7fa2040d3e12f0639d6e719694af456eb230fb9b66d1ee2bc13dd42f6"
+          },
+          {
+            "path": "glyphs/OFL.txt",
+            "filename": "municipio-16015.map.glyphs_OFL.txt",
+            "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16015-v1.0.0/municipio-16015.map.glyphs_OFL.txt",
+            "size_bytes": 4396,
+            "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a"
+          },
+          {
+            "path": "glyphs/Noto Sans Regular/0-255.pbf",
+            "filename": "municipio-16015.map.glyphs_Noto_Sans_Regular_0-255.pbf",
+            "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16015-v1.0.0/municipio-16015.map.glyphs_Noto_Sans_Regular_0-255.pbf",
+            "size_bytes": 76580,
+            "sha256": "ef1f38a3f1978591e846e9eaddf8a54f7047f546fc6aaed7872cc53151a5de78"
+          }
+        ]
+      }
     }
   ]
 }
