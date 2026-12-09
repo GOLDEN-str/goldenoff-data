@@ -194,8 +194,8 @@
         19.79733222
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16022-v1.0.0",
       "routing": {
         "filename": "municipio-16022.gor.sqlite",
@@ -276,8 +276,8 @@
         20.29800022
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16031-v1.0.0",
       "routing": {
         "filename": "municipio-16031.gor.sqlite",
@@ -358,8 +358,8 @@
         19.70292509
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16032-v1.0.0",
       "routing": {
         "filename": "municipio-16032.gor.sqlite",
@@ -440,8 +440,8 @@
         20.03864478
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16036-v1.0.0",
       "routing": {
         "filename": "municipio-16036.gor.sqlite",
@@ -522,8 +522,8 @@
         19.57717834
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16039-v1.0.0",
       "routing": {
         "filename": "municipio-16039.gor.sqlite",
@@ -604,8 +604,8 @@
         20.00826018
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16050-v1.0.0",
       "routing": {
         "filename": "municipio-16050.gor.sqlite",
@@ -686,8 +686,8 @@
         19.54354606
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16001-v1.0.0",
       "routing": {
         "filename": "municipio-16001.gor.sqlite",
@@ -768,8 +768,8 @@
         19.063535547
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16002-v1.0.0",
       "routing": {
         "filename": "municipio-16002.gor.sqlite",
@@ -850,8 +850,8 @@
         20.24349646
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16004-v1.0.0",
       "routing": {
         "filename": "municipio-16004.gor.sqlite",
@@ -932,8 +932,8 @@
         19.669786021
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16005-v1.0.0",
       "routing": {
         "filename": "municipio-16005.gor.sqlite",
@@ -1014,8 +1014,8 @@
         19.22798295
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16006-v1.0.0",
       "routing": {
         "filename": "municipio-16006.gor.sqlite",
@@ -1096,8 +1096,8 @@
         19.70487585
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16007-v1.0.0",
       "routing": {
         "filename": "municipio-16007.gor.sqlite",
@@ -1178,8 +1178,8 @@
         18.68546029
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16008-v1.0.0",
       "routing": {
         "filename": "municipio-16008.gor.sqlite",
@@ -1260,8 +1260,8 @@
         19.308654051
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16009-v1.0.0",
       "routing": {
         "filename": "municipio-16009.gor.sqlite",
@@ -1349,8 +1349,8 @@
         20.28080942
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16011-v1.0.0",
       "routing": {
         "filename": "municipio-16011.gor.sqlite",
@@ -1431,8 +1431,8 @@
         19.43515734
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16012-v1.0.0",
       "routing": {
         "filename": "municipio-16012.gor.sqlite",
@@ -1513,8 +1513,8 @@
         19.19105954
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16013-v1.0.0",
       "routing": {
         "filename": "municipio-16013.gor.sqlite",
@@ -1595,8 +1595,8 @@
         19.03559929
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16015-v1.0.0",
       "routing": {
         "filename": "municipio-16015.gor.sqlite",
@@ -1677,8 +1677,8 @@
         19.9003486
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16016-v1.0.0",
       "routing": {
         "filename": "municipio-16016.gor.sqlite",
@@ -1759,8 +1759,8 @@
         19.9028644
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16019-v1.0.0",
       "routing": {
         "filename": "municipio-16019.gor.sqlite",
@@ -1841,8 +1841,8 @@
         19.81423791
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16021-v1.0.0",
       "routing": {
         "filename": "municipio-16021.gor.sqlite",
@@ -1923,8 +1923,8 @@
         20.1160488
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16023-v1.0.0",
       "routing": {
         "filename": "municipio-16023.gor.sqlite",
@@ -2005,8 +2005,8 @@
         19.83354517
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16024-v1.0.0",
       "routing": {
         "filename": "municipio-16024.gor.sqlite",
@@ -2087,8 +2087,8 @@
         19.89314478
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16025-v1.0.0",
       "routing": {
         "filename": "municipio-16025.gor.sqlite",
@@ -2169,8 +2169,8 @@
         18.99113637
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16026-v1.0.0",
       "routing": {
         "filename": "municipio-16026.gor.sqlite",
@@ -2251,8 +2251,8 @@
         19.97156226
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16027-v1.0.0",
       "routing": {
         "filename": "municipio-16027.gor.sqlite",
@@ -2333,8 +2333,8 @@
         20.23466378
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16028-v1.0.0",
       "routing": {
         "filename": "municipio-16028.gor.sqlite",
@@ -2415,8 +2415,8 @@
         18.9549558
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16029-v1.0.0",
       "routing": {
         "filename": "municipio-16029.gor.sqlite",
@@ -2497,8 +2497,8 @@
         19.86245317
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16034-v1.0.0",
       "routing": {
         "filename": "municipio-16034.gor.sqlite",
@@ -2579,8 +2579,8 @@
         19.07491069
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16035-v1.0.0",
       "routing": {
         "filename": "municipio-16035.gor.sqlite",
@@ -2661,8 +2661,8 @@
         18.87538992
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16038-v1.0.0",
       "routing": {
         "filename": "municipio-16038.gor.sqlite",
@@ -2743,8 +2743,8 @@
         19.87152945
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16040-v1.0.0",
       "routing": {
         "filename": "municipio-16040.gor.sqlite",
@@ -2825,8 +2825,8 @@
         19.78930452
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16041-v1.0.0",
       "routing": {
         "filename": "municipio-16041.gor.sqlite",
@@ -2907,8 +2907,8 @@
         20.22472475
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16042-v1.0.0",
       "routing": {
         "filename": "municipio-16042.gor.sqlite",
@@ -2989,8 +2989,8 @@
         19.988116921
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16044-v1.0.0",
       "routing": {
         "filename": "municipio-16044.gor.sqlite",
@@ -3071,8 +3071,8 @@
         20.051648291
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16045-v1.0.0",
       "routing": {
         "filename": "municipio-16045.gor.sqlite",
@@ -3153,8 +3153,8 @@
         19.350351491
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16046-v1.0.0",
       "routing": {
         "filename": "municipio-16046.gor.sqlite",
@@ -3235,8 +3235,8 @@
         19.52307694
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16047-v1.0.0",
       "routing": {
         "filename": "municipio-16047.gor.sqlite",
@@ -3317,8 +3317,8 @@
         19.63215549
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16048-v1.0.0",
       "routing": {
         "filename": "municipio-16048.gor.sqlite",
@@ -3399,8 +3399,8 @@
         19.53887506
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16049-v1.0.0",
       "routing": {
         "filename": "municipio-16049.gor.sqlite",
@@ -3481,8 +3481,8 @@
         20.14124008
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16051-v1.0.0",
       "routing": {
         "filename": "municipio-16051.gor.sqlite",
@@ -3563,8 +3563,8 @@
         18.25040603
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16052-v1.0.0",
       "routing": {
         "filename": "municipio-16052.gor.sqlite",
@@ -3645,8 +3645,8 @@
         20.04482555
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16054-v1.0.0",
       "routing": {
         "filename": "municipio-16054.gor.sqlite",
@@ -3727,8 +3727,8 @@
         19.109260661
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16055-v1.0.0",
       "routing": {
         "filename": "municipio-16055.gor.sqlite",
@@ -3809,8 +3809,8 @@
         19.75069412
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16056-v1.0.0",
       "routing": {
         "filename": "municipio-16056.gor.sqlite",
@@ -3891,8 +3891,8 @@
         19.22421968
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16057-v1.0.0",
       "routing": {
         "filename": "municipio-16057.gor.sqlite",
@@ -3973,8 +3973,8 @@
         19.49326774
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16058-v1.0.0",
       "routing": {
         "filename": "municipio-16058.gor.sqlite",
@@ -4055,8 +4055,8 @@
         19.28847014
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16059-v1.0.0",
       "routing": {
         "filename": "municipio-16059.gor.sqlite",
@@ -4137,8 +4137,8 @@
         20.343178109
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16060-v1.0.0",
       "routing": {
         "filename": "municipio-16060.gor.sqlite",
@@ -4219,8 +4219,8 @@
         19.64531363
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16061-v1.0.0",
       "routing": {
         "filename": "municipio-16061.gor.sqlite",
@@ -4301,8 +4301,8 @@
         20.22429772
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16062-v1.0.0",
       "routing": {
         "filename": "municipio-16062.gor.sqlite",
@@ -4383,8 +4383,8 @@
         19.28127557
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16064-v1.0.0",
       "routing": {
         "filename": "municipio-16064.gor.sqlite",
@@ -4465,8 +4465,8 @@
         19.74159638
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16065-v1.0.0",
       "routing": {
         "filename": "municipio-16065.gor.sqlite",
@@ -4547,8 +4547,8 @@
         20.2247904
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16067-v1.0.0",
       "routing": {
         "filename": "municipio-16067.gor.sqlite",
@@ -4629,8 +4629,8 @@
         19.58186337
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16068-v1.0.0",
       "routing": {
         "filename": "municipio-16068.gor.sqlite",
@@ -4711,8 +4711,8 @@
         19.98143772
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16070-v1.0.0",
       "routing": {
         "filename": "municipio-16070.gor.sqlite",
@@ -4793,8 +4793,8 @@
         20.28598071
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16071-v1.0.0",
       "routing": {
         "filename": "municipio-16071.gor.sqlite",
@@ -4875,8 +4875,8 @@
         19.85656685
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16072-v1.0.0",
       "routing": {
         "filename": "municipio-16072.gor.sqlite",
@@ -4957,8 +4957,8 @@
         19.77827902
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16073-v1.0.0",
       "routing": {
         "filename": "municipio-16073.gor.sqlite",
@@ -5039,8 +5039,8 @@
         20.17168183
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16074-v1.0.0",
       "routing": {
         "filename": "municipio-16074.gor.sqlite",
@@ -5121,8 +5121,8 @@
         19.814658551
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16075-v1.0.0",
       "routing": {
         "filename": "municipio-16075.gor.sqlite",
@@ -5203,8 +5203,8 @@
         20.093545571
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16076-v1.0.0",
       "routing": {
         "filename": "municipio-16076.gor.sqlite",
@@ -5285,8 +5285,8 @@
         18.83052711
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16077-v1.0.0",
       "routing": {
         "filename": "municipio-16077.gor.sqlite",
@@ -5367,8 +5367,8 @@
         20.09195417
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16078-v1.0.0",
       "routing": {
         "filename": "municipio-16078.gor.sqlite",
@@ -5449,8 +5449,8 @@
         19.83745452
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16080-v1.0.0",
       "routing": {
         "filename": "municipio-16080.gor.sqlite",
@@ -5531,8 +5531,8 @@
         19.32217789
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16081-v1.0.0",
       "routing": {
         "filename": "municipio-16081.gor.sqlite",
@@ -5613,8 +5613,8 @@
         19.41547332
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16082-v1.0.0",
       "routing": {
         "filename": "municipio-16082.gor.sqlite",
@@ -5695,8 +5695,8 @@
         19.53407532
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16083-v1.0.0",
       "routing": {
         "filename": "municipio-16083.gor.sqlite",
@@ -5777,8 +5777,8 @@
         19.99149848
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16084-v1.0.0",
       "routing": {
         "filename": "municipio-16084.gor.sqlite",
@@ -5859,8 +5859,8 @@
         20.35816358
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16086-v1.0.0",
       "routing": {
         "filename": "municipio-16086.gor.sqlite",
@@ -5941,8 +5941,8 @@
         19.2453592
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16089-v1.0.0",
       "routing": {
         "filename": "municipio-16089.gor.sqlite",
@@ -6023,8 +6023,8 @@
         19.90077095
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16091-v1.0.0",
       "routing": {
         "filename": "municipio-16091.gor.sqlite",
@@ -6105,8 +6105,8 @@
         19.34794078
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16092-v1.0.0",
       "routing": {
         "filename": "municipio-16092.gor.sqlite",
@@ -6187,8 +6187,8 @@
         19.87054848
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16093-v1.0.0",
       "routing": {
         "filename": "municipio-16093.gor.sqlite",
@@ -6269,8 +6269,8 @@
         19.86824523
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16095-v1.0.0",
       "routing": {
         "filename": "municipio-16095.gor.sqlite",
@@ -6351,8 +6351,8 @@
         18.84639118
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16096-v1.0.0",
       "routing": {
         "filename": "municipio-16096.gor.sqlite",
@@ -6433,8 +6433,8 @@
         19.18752474
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16097-v1.0.0",
       "routing": {
         "filename": "municipio-16097.gor.sqlite",
@@ -6515,8 +6515,8 @@
         19.65231746
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16098-v1.0.0",
       "routing": {
         "filename": "municipio-16098.gor.sqlite",
@@ -6597,8 +6597,8 @@
         19.44228789
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16099-v1.0.0",
       "routing": {
         "filename": "municipio-16099.gor.sqlite",
@@ -6679,8 +6679,8 @@
         19.662509981
       ],
       "published": true,
-      "enabled": false,
-      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "enabled": true,
+      "activation_note": "Activada para descarga pública el 2026-12-09 por solicitud del propietario. Release v1.0.0 publicada: inventario de assets completo y tamaños/URLs coinciden con el catálogo; SHA-256 declarados en manifiestos del catálogo. Sin validación Android individual ni navegación entre municipios verificada; corregir incidencias conforme se detecten.",
       "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16100-v1.0.0",
       "routing": {
         "filename": "municipio-16100.gor.sqlite",
