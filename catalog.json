@@ -6664,6 +6664,88 @@
           }
         ]
       }
+    },
+    {
+      "id": "municipio-16100",
+      "name": "Tzintzuntzan",
+      "country": "MX",
+      "state": "Michoacán de Ocampo",
+      "coverage_type": "municipal",
+      "version": "1.0.0",
+      "bbox": [
+        -101.652798119,
+        19.559174891,
+        -101.429376059,
+        19.662509981
+      ],
+      "published": true,
+      "enabled": false,
+      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16100-v1.0.0",
+      "routing": {
+        "filename": "municipio-16100.gor.sqlite",
+        "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16100-v1.0.0/municipio-16100.gor.sqlite",
+        "size_bytes": 6967296,
+        "sha256": "357db9aba8b66324b416d21222f2a543daacd34446d33646e524f16578d45588",
+        "manifest": {
+          "filename": "municipio-16100.gor.sqlite.manifest.json",
+          "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16100-v1.0.0/municipio-16100.gor.sqlite.manifest.json",
+          "size_bytes": 12318,
+          "sha256": "bf330c6d1bd46787a0b43ec9d1c3daf88bbe44b162cdfb51276855d2069141a9"
+        }
+      },
+      "attribution": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "parent_id": "geo_16",
+      "boundary_type": "polygon",
+      "boundary_sha256": "b1c5344901051a74e606f9d1f03c7f93de2e2558c8392b2db89c3cab60fec078",
+      "poi": {
+        "filename": "municipio-16100.poi.sqlite",
+        "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16100-v1.0.0/municipio-16100.poi.sqlite",
+        "size_bytes": 90112,
+        "sha256": "b0c9f56e5a9dfa133fc18f93de2620944c1af68e7d26813e2c26031ca5ca4919",
+        "manifest": {
+          "filename": "municipio-16100.poi.sqlite.manifest.json",
+          "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16100-v1.0.0/municipio-16100.poi.sqlite.manifest.json",
+          "size_bytes": 1298,
+          "sha256": "3b400b0d19fffade4c410e3f721c0d0b3c32e851214cda9f51e21c7536027eed"
+        }
+      },
+      "map": {
+        "filename": "municipio-16100.map.pmtiles",
+        "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16100-v1.0.0/municipio-16100.map.pmtiles",
+        "size_bytes": 466595,
+        "sha256": "2026aa449653f07252165261000b95219f70df4f103cf764f127e6304b864eba",
+        "manifest": {
+          "filename": "municipio-16100.map.pmtiles.manifest.json",
+          "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16100-v1.0.0/municipio-16100.map.pmtiles.manifest.json",
+          "size_bytes": 1896,
+          "sha256": "9529517c561a2915e63c5ed22915d679d888ace33b224421c5c68825a235b466"
+        },
+        "resources": [
+          {
+            "path": "style.template.json",
+            "filename": "municipio-16100.map.style.template.json",
+            "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16100-v1.0.0/municipio-16100.map.style.template.json",
+            "size_bytes": 2155,
+            "sha256": "b2fe39f7fa2040d3e12f0639d6e719694af456eb230fb9b66d1ee2bc13dd42f6"
+          },
+          {
+            "path": "glyphs/OFL.txt",
+            "filename": "municipio-16100.map.glyphs_OFL.txt",
+            "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16100-v1.0.0/municipio-16100.map.glyphs_OFL.txt",
+            "size_bytes": 4396,
+            "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a"
+          },
+          {
+            "path": "glyphs/Noto Sans Regular/0-255.pbf",
+            "filename": "municipio-16100.map.glyphs_Noto_Sans_Regular_0-255.pbf",
+            "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16100-v1.0.0/municipio-16100.map.glyphs_Noto_Sans_Regular_0-255.pbf",
+            "size_bytes": 76580,
+            "sha256": "ef1f38a3f1978591e846e9eaddf8a54f7047f546fc6aaed7872cc53151a5de78"
+          }
+        ]
+      }
     }
   ]
 }
