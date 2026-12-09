@@ -2892,6 +2892,88 @@
           }
         ]
       }
+    },
+    {
+      "id": "municipio-16042",
+      "name": "Ixtlán",
+      "country": "MX",
+      "state": "Michoacán de Ocampo",
+      "coverage_type": "municipal",
+      "version": "1.0.0",
+      "bbox": [
+        -102.47409942,
+        20.07385331,
+        -102.35564437,
+        20.22472475
+      ],
+      "published": true,
+      "enabled": false,
+      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16042-v1.0.0",
+      "routing": {
+        "filename": "municipio-16042.gor.sqlite",
+        "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16042-v1.0.0/municipio-16042.gor.sqlite",
+        "size_bytes": 5730304,
+        "sha256": "a24416737be60bdf28ff1b753bc76dfff55804c7b2ed0ce75fe5bdcf8a33b5b1",
+        "manifest": {
+          "filename": "municipio-16042.gor.sqlite.manifest.json",
+          "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16042-v1.0.0/municipio-16042.gor.sqlite.manifest.json",
+          "size_bytes": 8727,
+          "sha256": "cced12e06c2ffbd6ce9362fa07b3306078cec2222c3872b14daf828069be247e"
+        }
+      },
+      "attribution": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "parent_id": "geo_16",
+      "boundary_type": "polygon",
+      "boundary_sha256": "023b9f4946b2e732ef81d75128bea3fcedab8ea2ef1830fef61961114df9d67c",
+      "poi": {
+        "filename": "municipio-16042.poi.sqlite",
+        "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16042-v1.0.0/municipio-16042.poi.sqlite",
+        "size_bytes": 458752,
+        "sha256": "1dfc2cd31bfa5c1273491ee182bad8b8c17e4771ca313222b028381688f9a55d",
+        "manifest": {
+          "filename": "municipio-16042.poi.sqlite.manifest.json",
+          "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16042-v1.0.0/municipio-16042.poi.sqlite.manifest.json",
+          "size_bytes": 1162,
+          "sha256": "43aa4261d7d8bbce462d635d91bd22028914e43cc947a542d8f70128b6fc6305"
+        }
+      },
+      "map": {
+        "filename": "municipio-16042.map.pmtiles",
+        "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16042-v1.0.0/municipio-16042.map.pmtiles",
+        "size_bytes": 991766,
+        "sha256": "24ad5475e70bcb987b1a0e86e461cc69d3ca139dc5ccea4c45b5184cb4741b1f",
+        "manifest": {
+          "filename": "municipio-16042.map.pmtiles.manifest.json",
+          "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16042-v1.0.0/municipio-16042.map.pmtiles.manifest.json",
+          "size_bytes": 1891,
+          "sha256": "1a34f2311ae43507c56d36f9c67605d63186b9cc6732516da7692914d0513c4b"
+        },
+        "resources": [
+          {
+            "path": "style.template.json",
+            "filename": "municipio-16042.map.style.template.json",
+            "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16042-v1.0.0/municipio-16042.map.style.template.json",
+            "size_bytes": 2155,
+            "sha256": "b2fe39f7fa2040d3e12f0639d6e719694af456eb230fb9b66d1ee2bc13dd42f6"
+          },
+          {
+            "path": "glyphs/OFL.txt",
+            "filename": "municipio-16042.map.glyphs_OFL.txt",
+            "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16042-v1.0.0/municipio-16042.map.glyphs_OFL.txt",
+            "size_bytes": 4396,
+            "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a"
+          },
+          {
+            "path": "glyphs/Noto Sans Regular/0-255.pbf",
+            "filename": "municipio-16042.map.glyphs_Noto_Sans_Regular_0-255.pbf",
+            "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16042-v1.0.0/municipio-16042.map.glyphs_Noto_Sans_Regular_0-255.pbf",
+            "size_bytes": 76580,
+            "sha256": "ef1f38a3f1978591e846e9eaddf8a54f7047f546fc6aaed7872cc53151a5de78"
+          }
+        ]
+      }
     }
   ]
 }
