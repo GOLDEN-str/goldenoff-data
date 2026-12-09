@@ -6090,6 +6090,88 @@
           }
         ]
       }
+    },
+    {
+      "id": "municipio-16092",
+      "name": "Tiquicheo de Nicolás Romero",
+      "country": "MX",
+      "state": "Michoacán de Ocampo",
+      "coverage_type": "municipal",
+      "version": "1.0.0",
+      "bbox": [
+        -101.05568691,
+        18.79412549,
+        -100.52305006,
+        19.34794078
+      ],
+      "published": true,
+      "enabled": false,
+      "activation_note": "Pendiente de pruebas automatizadas de instalación y rutas offline.",
+      "release_url": "https://github.com/GOLDEN-str/goldenoff-data/releases/tag/municipio-16092-v1.0.0",
+      "routing": {
+        "filename": "municipio-16092.gor.sqlite",
+        "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16092-v1.0.0/municipio-16092.gor.sqlite",
+        "size_bytes": 24154112,
+        "sha256": "a6efb1c34c1f98a3bc75b340df1c191b2d2808bcdc8c01398f4b418311667365",
+        "manifest": {
+          "filename": "municipio-16092.gor.sqlite.manifest.json",
+          "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16092-v1.0.0/municipio-16092.gor.sqlite.manifest.json",
+          "size_bytes": 16641,
+          "sha256": "e022bd7e560bed6cc99a6916deea28f8002ecadf9555b54b6ced0a19c88952ed"
+        }
+      },
+      "attribution": "© OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "parent_id": "geo_16",
+      "boundary_type": "polygon",
+      "boundary_sha256": "d221d5483953b5fd8fa5d280f1c3897120459196ba57ab3fcc02572134b37f94",
+      "poi": {
+        "filename": "municipio-16092.poi.sqlite",
+        "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16092-v1.0.0/municipio-16092.poi.sqlite",
+        "size_bytes": 57344,
+        "sha256": "7015249e9db8ca870b19b811e6e064a026b694998091ed29cc4f8c2a03d9c1d4",
+        "manifest": {
+          "filename": "municipio-16092.poi.sqlite.manifest.json",
+          "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16092-v1.0.0/municipio-16092.poi.sqlite.manifest.json",
+          "size_bytes": 1237,
+          "sha256": "7438fd09fce5afd93628d76968e206e92327b311979101d63d4dbffc56d82d9e"
+        }
+      },
+      "map": {
+        "filename": "municipio-16092.map.pmtiles",
+        "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16092-v1.0.0/municipio-16092.map.pmtiles",
+        "size_bytes": 976474,
+        "sha256": "2b6563b5a39aabcbdbc0840834fd0252cbe831adf88025d5f89a3350a2923643",
+        "manifest": {
+          "filename": "municipio-16092.map.pmtiles.manifest.json",
+          "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16092-v1.0.0/municipio-16092.map.pmtiles.manifest.json",
+          "size_bytes": 1898,
+          "sha256": "0edb8335e0de3c4083a2297cf1828bc83112e9c5f292f8aea5db625904ac3f26"
+        },
+        "resources": [
+          {
+            "path": "style.template.json",
+            "filename": "municipio-16092.map.style.template.json",
+            "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16092-v1.0.0/municipio-16092.map.style.template.json",
+            "size_bytes": 2155,
+            "sha256": "b2fe39f7fa2040d3e12f0639d6e719694af456eb230fb9b66d1ee2bc13dd42f6"
+          },
+          {
+            "path": "glyphs/OFL.txt",
+            "filename": "municipio-16092.map.glyphs_OFL.txt",
+            "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16092-v1.0.0/municipio-16092.map.glyphs_OFL.txt",
+            "size_bytes": 4396,
+            "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a"
+          },
+          {
+            "path": "glyphs/Noto Sans Regular/0-255.pbf",
+            "filename": "municipio-16092.map.glyphs_Noto_Sans_Regular_0-255.pbf",
+            "url": "https://github.com/GOLDEN-str/goldenoff-data/releases/download/municipio-16092-v1.0.0/municipio-16092.map.glyphs_Noto_Sans_Regular_0-255.pbf",
+            "size_bytes": 76580,
+            "sha256": "ef1f38a3f1978591e846e9eaddf8a54f7047f546fc6aaed7872cc53151a5de78"
+          }
+        ]
+      }
     }
   ]
 }
